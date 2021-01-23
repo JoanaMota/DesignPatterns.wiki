@@ -13,7 +13,7 @@ I also based my implementation on the examples provided in the [Refactoring GURU
 - [[Observer Pattern|The Observer Pattern]]
 - [[Decorator Pattern|The Decorator Pattern]]
 - [[Factory Method Pattern|The Factory Method Pattern]]
-- [[Abstract Factory Pattern|The Abstract Factory Pattern]]
+- [[Abstract Factory Method Pattern|The Abstract Factory Method Pattern]]
 ---
 
 # Compilation
