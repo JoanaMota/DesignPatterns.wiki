@@ -45,7 +45,8 @@ Note that the *Factory Method* doesn’t have to create new instances all the ti
 
 The Concrete Creators are the only ones with knowledge of how to create the Concrete Products.
 
-![](PizzaFactory.png)
+[[/images/FactoryPattern/PizzaFactory.png|ALT TEXT]]
+
 # Expected Output:
 ```
 APP: We need a Pizza store in Chicago, New York and California
