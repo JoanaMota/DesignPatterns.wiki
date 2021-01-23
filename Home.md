@@ -9,8 +9,8 @@ I also based my implementation on the examples provided in the [Refactoring GURU
 ---
 
 # Currently Implemented Design Patterns:
-- Strategy Pattern
-- Observer Pattern
+- [Strategy Pattern](The Strategy Pattern) 
+- [Observer Pattern](The Observer Pattern) 
 - Decorator Pattern
 - Factory Method Pattern
 - Abstract Factory Pattern
