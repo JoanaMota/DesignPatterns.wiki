@@ -12,8 +12,8 @@ I also based my implementation on the examples provided in the [Refactoring GURU
 - [[Strategy Pattern|The Strategy Pattern]]
 - [[Observer Pattern|The Observer Pattern]]
 - [[Decorator Pattern|The Decorator Pattern]]
-- Factory Method Pattern
-- Abstract Factory Pattern
+- [[Factory Method Pattern|The Factory Method Pattern]]
+- [[Abstract Factory Pattern|The Abstract Factory Pattern]]
 ---
 
 # Compilation
