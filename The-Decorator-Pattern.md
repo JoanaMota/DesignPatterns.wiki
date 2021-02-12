@@ -1,4 +1,6 @@
 # [The Decorator Pattern](https://refactoring.guru/design-patterns/decorator) : Structural Design Pattern
+[Checkout the implementation here](https://github.com/JoanaMota/DesignPatterns/tree/main/Decorator_Pattern)
+
 Attach additional responsibilities to an object dynamically. Decorators provide a flexible alternative to subclassing for extending functionality.
 ---
 # OO Principles:

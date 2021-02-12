@@ -1,4 +1,7 @@
 # [The Factory Method Pattern](https://refactoring.guru/design-patterns/factory-method) : Creational Pattern
+
+[Checkout the implementation here](https://github.com/JoanaMota/DesignPatterns/tree/main/Factory_Pattern)
+
 The Factory Method Pattern defines an interface for creating an object, but lets subclasses decide which class to instantiate. Factory Method lets a class defer instantiation to subclasses.
 
 ---
