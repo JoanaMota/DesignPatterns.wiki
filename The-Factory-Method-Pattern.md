@@ -1,4 +1,4 @@
-# [The Factory Method Pattern](https://refactoring.guru/design-patterns/factory-method) : Creational Pattern
+# [The Factory Method Pattern](https://refactoring.guru/design-patterns/factory-method) : Creational Design Pattern
 
 [Checkout the implementation here](https://github.com/JoanaMota/DesignPatterns/tree/main/Factory_Pattern)
 
@@ -48,7 +48,8 @@ Note that the *Factory Method* doesn’t have to create new instances all the ti
 
 The Concrete Creators are the only ones with knowledge of how to create the Concrete Products.
 
-[[/images/FactoryPattern/PizzaFactory.png|ALT TEXT]]
+![](images/FactoryPattern/PizzaFactory.png)
+
 
 # Expected Output:
 ```

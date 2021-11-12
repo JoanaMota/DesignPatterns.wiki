@@ -9,12 +9,12 @@ different contexts — such as different regions, different operating systems, o
 
 **The Abstract Factory Pattern**
 
-[[/images/AbstractPattern/AbstractFactory.png|ALT TEXT]]
+![](images/AbstractPattern/AbstractFactory.png)
 
 
 **The Ingredients Factory**
 
-[[/images/AbstractPattern/IngredientsFactory.png|ALT TEXT]]
+![](images/AbstractPattern/IngredientsFactory.png)
 
 Both the Factory and Abstract Factory encapsulate object creation and lead to more decoupled, flexible designs.
 

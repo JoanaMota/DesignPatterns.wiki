@@ -9,11 +9,12 @@ I also based my implementation on the examples provided in the [Refactoring GURU
 ---
 
 # Currently Implemented Design Patterns:
-- [[Strategy Pattern|The Strategy Pattern]]
-- [[Observer Pattern|The Observer Pattern]]
-- [[Decorator Pattern|The Decorator Pattern]]
-- [[Factory Method Pattern|The Factory Method Pattern]]
-- [[Abstract Factory Method Pattern|The Abstract Factory Method Pattern]]
+- [[Strategy Pattern : Behavioral|The Strategy Pattern]]
+- [[Observer Pattern : Behavioral|The Observer Pattern]]
+- [[Decorator Pattern : Structural The Decorator Pattern]]
+- [[Factory Method Pattern : Creational|The Factory Method Pattern]]
+- [[Abstract Factory Method Pattern : Creational|The Abstract Factory Method Pattern]]
+- [[Singleton Pattern : Creational|The Singleton Pattern]]
 ---
 
 # Compilation
