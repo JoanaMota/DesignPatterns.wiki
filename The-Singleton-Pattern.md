@@ -1,4 +1,4 @@
-# [The Factory Method Pattern](https://refactoring.guru/design-patterns/factory-method) : Creational Design Pattern
+# [The Singleton Pattern](https://refactoring.guru/design-patterns/singleton) : Creational Design Pattern
 
 [Checkout the implementation here]()
 
