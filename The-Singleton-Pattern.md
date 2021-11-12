@@ -1,7 +1,5 @@
 # [The Singleton Pattern](https://refactoring.guru/design-patterns/singleton) : Creational Design Pattern
 
-[Checkout the implementation here]()
-
 The **Singleton Pattern** ensures a class has only one instance, and provides a global
 point of access to it.
 
@@ -61,13 +59,6 @@ public:
 
 [Checkout the code of a general Singleton here](https://github.com/JoanaMota/DesignPatterns/blob/main/Singleton_Pattern/include/singleton.hpp)
 
-
-```plantuml
-@startuml
-Bob -[#red]> Alice : hello
-Alice -[#0000FF]->Bob : ok
-@enduml
-```
 
 [Checkout an example of usage here](https://github.com/JoanaMota/DesignPatterns/blob/main/Singleton_Pattern/src/singleton_pattern_node.cpp)
 
