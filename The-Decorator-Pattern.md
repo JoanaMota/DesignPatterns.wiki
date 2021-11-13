@@ -2,6 +2,9 @@
 [Checkout the implementation here](https://github.com/JoanaMota/DesignPatterns/tree/main/Decorator_Pattern)
 
 Attach additional responsibilities to an object dynamically. Decorators provide a flexible alternative to subclassing for extending functionality.
+
+![](images/Decorator.png)
+
 ---
 # OO Principles:
 - **Open-Closed Principle-** Classes should be open for extension but closed for modification.

@@ -1,9 +1,10 @@
 # [The Singleton Pattern](https://refactoring.guru/design-patterns/singleton) : Creational Design Pattern
 
-The **Singleton Pattern** ensures a class has only one instance, and provides a global
-point of access to it.
+The **Singleton Pattern** ensures a class has only one instance, and provides a global point of access to it.
 
 You need to use the class name to reference a static method `static Singleton *m_uniqueInstance`.
+
+![](images/Singleton.png)
 
 ```cpp
 class Singleton

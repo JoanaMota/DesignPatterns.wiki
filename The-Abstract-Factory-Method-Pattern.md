@@ -7,6 +7,8 @@ The Abstract Factory Method provides an interface for creating families of relat
 By writing code that uses this interface, we decouple our code from the actual factory that creates the products. That allows us to implement a variety of factories that produce products meant for
 different contexts — such as different regions, different operating systems, or different look and feels.
 
+![](images/Abstract_Factory_Method.png)
+
 **The Abstract Factory Pattern**
 
 ![](images/AbstractPattern/AbstractFactory.png)

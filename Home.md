@@ -9,12 +9,26 @@ I also based my implementation on the examples provided in the [Refactoring GURU
 ---
 
 # Currently Implemented Design Patterns:
-- [[Strategy Pattern : Behavioral|The Strategy Pattern]]
-- [[Observer Pattern : Behavioral|The Observer Pattern]]
-- [[Decorator Pattern : Structural| The Decorator Pattern]]
-- [[Factory Method Pattern : Creational|The Factory Method Pattern]]
-- [[Abstract Factory Method Pattern : Creational|The Abstract Factory Method Pattern]]
-- [[Singleton Pattern : Creational|The Singleton Pattern]]
+
+
+## Behavioral
+|                                            Name                                            |                                                                            Description                                                                            |                                              Object Oriented Principles                                               |          Design          |
+| :----------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------: | :----------------------: |
+| [Strategy Pattern](https://github.com/JoanaMota/DesignPatterns/wiki/The-Strategy-Pattern)  | Defines a family of algorithms, encapsulates each one and makes them interchangeable.<br>Strategy lets the algorithm vary independently from clients that use it. | - Encapsulate what varies.<br> - Favor Composition over Inheritance<br> - Program to interfaces, not implementations. | ![](images/Strategy.png) |
+| [Observer Pattern](https://github.com/JoanaMota/DesignPatterns/wiki/TThe-Observer-Pattern) |        Defines a one-to-many dependency between objects so that when one object changes state, all its dependents are notified and updated automatically.         |                          - Strive for loosely coupled designs between objects that interact.                          | ![](images/Observer.png) |
+## Structural
+|                                            Name                                             |                                                                    Description                                                                     |                                   Object Oriented Principles                                   |          Design           |
+| :-----------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------------: | :-----------------------: |
+| [Decorator Pattern](https://github.com/JoanaMota/DesignPatterns/wiki/The-Decorator-Pattern) | Attach additional responsibilities to an object dynamically. Decorators provide a flexible alternative to subclassing for extending functionality. | - **Open-Closed Principle:** Classes should be open for extension but closed for modification. | ![](images/Decorator.png) |
+## Creational
+|                                                          Name                                                           |                                                                            Description                                                                             |                                        Object Oriented Principles                                        |                 Design                  |
+| :---------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------: | :-------------------------------------: |
+|          [Factory Method Pattern](https://github.com/JoanaMota/DesignPatterns/wiki/The-Factory-Method-Pattern)          | Defines an interface for creating an object, but lets subclasses decide which class to instantiate. Factory Method lets a class defer instantiation to subclasses. | - **The Dependency Inversion Principle:** Depend upon abstractions. Do not depend upon concrete classes. |     ![](images/Factory_Method.png)      |
+| [Abstract Factory Method Pattern](https://github.com/JoanaMota/DesignPatterns/wiki/The-Abstract-Factory-Method-Pattern) |                       Provides an interface for creating families of related or dependent objects without specifying their concrete classes.                       | - **The Dependency Inversion Principle:** Depend upon abstractions. Do not depend upon concrete classes. | ![](images/Abstract_Factory_Method.png) |
+|               [Singleton Pattern](https://github.com/JoanaMota/DesignPatterns/wiki/The-Singleton-Pattern)               |                                        Ensures a class has only one instance, and provides a global point of access to it.                                         |                                                                                                          |        ![](images/Singleton.png)        |
+
+Note: This is only my implementation of these patterns so it can have some mistakes or things to be improved.
+
 ---
 
 # Compilation
@@ -39,5 +53,4 @@ Execute the script as follows:
 $ setup_package.py Observer
 ```
 
-Note: This is only my implementation of these patterns so it can have some mistakes or things to be improved.
 
