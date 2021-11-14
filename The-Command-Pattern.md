@@ -16,9 +16,6 @@ A command object encapsulates a request by binding together a set of actions on 
 ![](images/CommandPattern/logging_requests.png)
 
 ---
-# OO Principles:
-
----
 # The Remote control example:
 - **Invoker:** Remote Control `CSimpleRemoteControl`
 - **Command:** Command interface `ICommand`
