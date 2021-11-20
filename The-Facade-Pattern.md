@@ -44,4 +44,17 @@ float getTemp()
 
 # Expected Output:
 ```
+Get ready to watch a movie ...
+Turning on TV
+Turning on DVD Player
+Playing DVD
+Turning on Amplifier
+Setting Volume to: 8
+Setting Surround Sound
+Turning off movie ...
+Turning off Amplifier
+Stoping DVD
+Ejecting DVD on DVD Player
+Turning off DVD Player
+Turning off TV
 ```
